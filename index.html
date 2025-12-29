@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Muzammil Shareef - Resume</title>
+    <style>
+        body {
+            font-family: 'Calibri', Arial, sans-serif;
+            max-width: 850px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .resume-container {
+            background: white;
+            padding: 30px 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            font-size: 11pt;
+            line-height: 1.3;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 20pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .contact {
+            font-size: 9.5pt;
+            margin-top: 5px;
+            color: #333;
+        }
+        .contact a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        h2 {
+            font-size: 12pt;
+            font-weight: bold;
+            margin: 12px 0 5px 0;
+            padding-bottom: 2px;
+            border-bottom: 1.5px solid #333;
+            text-transform: uppercase;
+        }
+        .section {
+            margin-bottom: 10px;
+        }
+        .job-header, .project-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 3px;
+        }
+        .job-title {
+            font-weight: bold;
+            font-size: 10.5pt;
+        }
+        .company {
+            font-style: italic;
+            font-size: 10pt;
+        }
+        .date {
+            font-size: 9.5pt;
+            color: #555;
+        }
+        ul {
+            margin: 3px 0 8px 20px;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 2px;
+            font-size: 10pt;
+            line-height: 1.3;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 3fr;
+            gap: 5px 10px;
+            font-size: 10pt;
+        }
+        .skill-category {
+            font-weight: bold;
+        }
+        .education-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 4px;
+            font-size: 10pt;
+        }
+        .tech-stack {
+            font-size: 9.5pt;
+            color: #555;
+            margin: 2px 0;
+        }
+        .btn-container {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            background: #0066cc;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: all 0.3s;
+        }
+        .btn:hover {
+            background: #0052a3;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        .btn:active {
+            transform: translateY(0);
+        }
+        .btn-print {
+            background: #28a745;
+        }
+        .btn-print:hover {
+            background: #218838;
+        }
+        @media print {
+            body { background: white; margin: 0; }
+            .resume-container { box-shadow: none; padding: 0; }
+            .btn-container { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="btn-container">
+        <button class="btn btn-print" onclick="window.print()">🖨️ Print to PDF</button>
+        <button class="btn" onclick="downloadAsWord()">📄 Download Word</button>
+    </div>
+    
+    <div class="resume-container" id="resume">
+        <div class="header">
+            <h1>Mohammed Muzammil Shareef</h1>
+            <div class="contact">
+                📧 mohdmuzzammil633@gmail.com | 📱 +91-9030929925<br>
+                <a href="https://github.com/muzammilx07">GitHub: muzammilx07</a> | 
+                <a href="https://www.linkedin.com/in/muzammil633/">LinkedIn: muzammil633</a> | 
+                <a href="https://muzammils.vercel.app/">Portfolio: muzammils.vercel.app</a>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Education</h2>
+            <div class="education-item">
+                <span><strong>B.Tech in Computer Science Engineering</strong> | JNTUH</span>
+                <span>2026 (Pursuing)</span>
+            </div>
+            <div class="education-item">
+                <span><strong>Diploma in Computer Science</strong> | SBTET</span>
+                <span>2023 | 88.60%</span>
+            </div>
+            <div class="education-item">
+                <span><strong>Secondary School Certificate (10th)</strong> | SSC</span>
+                <span>2020 | 10 CGPA</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">Frontend:</div>
+                <div>React.js, Next.js, Redux, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3</div>
+                <div class="skill-category">Backend:</div>
+                <div>Node.js, Express.js, FastAPI, Python, RESTful APIs</div>
+                <div class="skill-category">Database:</div>
+                <div>MongoDB, Firebase</div>
+                <div class="skill-category">Tools & DevOps:</div>
+                <div>Git/GitHub, Docker, VS Code, Vite, Webpack</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Work Experience</h2>
+            <div class="job-header">
+                <div>
+                    <span class="job-title">Frontend Developer (UI/UX)</span> | <span class="company">Zatokshi Ventures</span>
+                </div>
+                <span class="date">Sep 2024 - Feb 2025</span>
+            </div>
+            <ul>
+                <li>Engineered responsive interfaces using React.js ensuring seamless experiences across devices, reducing turnaround time by 40%</li>
+                <li>Integrated 3D elements using WebGL-based libraries creating visually compelling components</li>
+                <li>Optimized performance through lazy loading and code splitting, achieving 30% faster page load times</li>
+                <li>Designed modular, reusable UI components with React.js following atomic design principles, improving code maintainability and reducing development time for new features by establishing a comprehensive component library</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Projects</h2>
+            
+            <div class="project-header">
+                <div><strong>AuraFlow - AI Workflow Builder</strong></div>
+                <div class="date"><a href="https://aura-flow.vercel.app/">Live Demo</a></div>
+            </div>
+            <div class="tech-stack">React, Redux, Tailwind, FastAPI, Python, MongoDB, OpenAI/Gemini APIs</div>
+            <ul>
+                <li>Architected visual AI workflow platform with drag-and-drop using React Flow, enabling non-technical users to build AI pipelines</li>
+                <li>Developed FastAPI backend for concurrent workflow executions, file processing, embeddings, and real-time LLM requests</li>
+                <li>Designed modular node system (LLM, PDF, Search, Conditional) supporting customizable automation pipelines</li>
+                 <li>Optimized frontend performance using Vite's fast build system, implemented lazy loading for heavy components, utilized Redux Toolkit for efficient centralized state management, and created a fully responsive UI with Tailwind CSS achieving sub-2-second initial load times and smooth 60fps interactions</li>
+            </ul>
+
+            <div class="project-header">
+                <div><strong>Netflix Clone - Streaming Platform UI</strong></div>
+                <div class="date"><a href="https://netflix-2-0-blue.vercel.app/">Live Demo</a></div>
+            </div>
+            <div class="tech-stack">React.js, Redux, Tailwind CSS, Node.js, Express.js, MongoDB, IMDb API</div>
+            <ul>
+                <li>Built feature-rich streaming interface with component-based architecture, achieving 95% visual accuracy with Netflix</li>
+                <li>Integrated IMDb API to display real-time movie metadata for 10,000+ titles with ratings, genres, and plot summaries</li>
+                <li>Implemented secure JWT authentication, protected routes, and session management with Express.js backend</li>
+                <li>Optimized performance through lazy loading and caching, reducing API calls by 60%</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Certifications & Achievements</h2>
+            <ul style="margin-top: 5px;">
+                <li><strong>Full Stack Developer Certification</strong> | Geekster - Completed intensive MERN stack program covering end-to-end application development and deployment</li>
+                <li>Solved <strong>300+ algorithmic problems</strong> on HackerRank and LeetCode demonstrating strong problem-solving abilities</li>
+                <li>Active participant in tech <strong>hackathons (Geekathons)</strong> building innovative solutions under time constraints</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function downloadAsWord() {
+            // Get the resume content
+            const resumeContent = document.getElementById('resume').innerHTML;
+            
+            // Create a proper Word-compatible HTML document
+            const wordDocument = `
+                <html xmlns:o='urn:schemas-microsoft-com:office:office' 
+                      xmlns:w='urn:schemas-microsoft-com:office:word' 
+                      xmlns='http://www.w3.org/TR/REC-html40'>
+                <head>
+                    <meta charset='utf-8'>
+                    <title>Mohammed Muzammil Shareef Resume</title>
+                    <style>
+                        body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; line-height: 1.3; }
+                        h1 { font-size: 20pt; font-weight: bold; text-align: center; text-transform: uppercase; letter-spacing: 1px; margin: 0; }
+                        h2 { font-size: 12pt; font-weight: bold; margin: 12px 0 5px 0; padding-bottom: 2px; border-bottom: 1.5px solid #333; text-transform: uppercase; }
+                        .header { text-align: center; margin-bottom: 15px; }
+                        .contact { font-size: 9.5pt; margin-top: 5px; color: #333; }
+                        .contact a { color: #0066cc; text-decoration: none; }
+                        .section { margin-bottom: 10px; }
+                        .job-header, .project-header { display: flex; justify-content: space-between; margin-bottom: 3px; }
+                        .job-title { font-weight: bold; font-size: 10.5pt; }
+                        .company { font-style: italic; font-size: 10pt; }
+                        .date { font-size: 9.5pt; color: #555; }
+                        ul { margin: 3px 0 8px 20px; padding: 0; }
+                        li { margin-bottom: 2px; font-size: 10pt; line-height: 1.3; }
+                        .skills-grid { display: table; width: 100%; font-size: 10pt; }
+                        .skill-category { font-weight: bold; display: table-cell; width: 25%; }
+                        .education-item { display: block; margin-bottom: 4px; font-size: 10pt; }
+                        .tech-stack { font-size: 9.5pt; color: #555; margin: 2px 0; font-style: italic; }
+                    </style>
+                </head>
+                <body>
+                    ${resumeContent}
+                </body>
+                </html>
+            `;
+            
+            // Create blob and download
+            const blob = new Blob(['\ufeff', wordDocument], {
+                type: 'application/msword'
+            });
+            
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'Mohammed_Muzammil_Shareef_Resume.doc';
+            
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
